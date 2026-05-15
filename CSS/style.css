@@ -111,6 +111,7 @@ html{
     background-image: linear-gradient(hsla(273, 72%, 32%, 0.85) 50% , hsla(273, 72%, 32%, 0.85) 50%) ,url(../Images/4a713135fa-60a8ac99fc66b07ce395.png);
     background-size: cover;
     background-position: center center;
+    background-attachment: fixed;
     /* min-height: 100vh; */
 }
 /* .home form{
@@ -273,7 +274,7 @@ html{
 }
 .special{
     background: linear-gradient(to right , #9316FB , #F79600);
-    -webkit-background-clip: text;
+    background-clip: text;
     -webkit-text-fill-color: transparent;
 }
 .badgee,
