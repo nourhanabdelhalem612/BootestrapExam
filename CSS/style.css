@@ -1019,6 +1019,7 @@ footer .concolusion{
 .property-types ul a span{
     color: black;
 }
+.property-types ul a:hover i,
 .property-types ul a:hover span{
     color: #9810FA;
 }
